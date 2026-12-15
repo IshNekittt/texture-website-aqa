@@ -1,0 +1,27 @@
+{
+  "name": "texture-website-aqa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IshNekittt/texture-website-aqa.git"
+  },
+  "keywords": [],
+  "author": "Nikita Ishchenko <nikitaishchenko334@gmail.com>",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/IshNekittt/texture-website-aqa/issues"
+  },
+  "homepage": "https://github.com/IshNekittt/texture-website-aqa#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
