@@ -1,11 +1,11 @@
 import * as z from "zod";
 import { BaseResponseSchema } from "./base.schema";
 
-const CategorySchema = z.object({
+export const CategorySchema = z.object({
   categoryName: z.string(),
   _id: z.string().regex(/^[0-9a-fA-F]{24}$/),
-  createdAt: z.iso.date().optional(),
-  updatedAt: z.iso.date().optional(),
+  createdAt: z.iso.datetime({ offset: true }).optional(),
+  updatedAt: z.iso.datetime({ offset: true }).optional(),
 });
 
 export const SingleCategorySchema = BaseResponseSchema.extend({
