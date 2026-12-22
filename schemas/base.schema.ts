@@ -10,16 +10,14 @@ export const HttpErrorResponseSchema = BaseResponseSchema.extend({
 });
 
 export const ValidationErrorResponseSchema = BaseResponseSchema.extend({
-  data: z
-    .array(
-      z.object({
-        message: z.string(),
-        path: z.array(z.union([z.string(), z.number()])),
-        type: z.string(),
-        context: z.record(z.string(), z.unknown()).optional(),
-      }),
-    )
-    .optional(),
+  data: z.array(
+    z.object({
+      message: z.string(),
+      path: z.array(z.union([z.string(), z.number()])),
+      type: z.string(),
+      context: z.record(z.string(), z.unknown()).optional(),
+    }),
+  ),
 });
 
 export const ConflictErrorResponseSchema = BaseResponseSchema.extend({
